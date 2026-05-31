@@ -2,7 +2,7 @@ use hocon_rs::Value;
 
 use crate::lc_action::LcAction;
 use crate::lc_entity_type::LcEntityType;
-use crate::lc_single_action_config::{LcSingleActionConfig, LcConfigRaw};
+use crate::lc_single_action_config::{LcConfigRaw, LcSingleActionConfig};
 use crate::parser::lc_config_parser::{parse_lc_config, parse_lc_config_raw};
 
 /// Parses a HOCON array into a `Vec<LcConfigRaw>` without interpreting effect bodies.

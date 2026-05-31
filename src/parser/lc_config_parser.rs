@@ -3,7 +3,7 @@ use hocon_rs::Value;
 use crate::collision_kind::CollisionKind;
 use crate::lc_action::LcAction;
 use crate::lc_entity_type::LcEntityType;
-use crate::lc_single_action_config::{LcSingleActionConfig, LcConfigRaw};
+use crate::lc_single_action_config::{LcConfigRaw, LcSingleActionConfig};
 use crate::parser::collision_kind_parser::parse_collision_kind;
 
 /// Parses a HOCON value into an `LcConfigRaw`, preserving the un-parsed effect value.

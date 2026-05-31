@@ -133,9 +133,10 @@ pub fn parse_game_effect(value: &Value) -> Result<Box<dyn LcAction<LcGameEntity>
     }
     let (name, inner) = obj.iter().next().unwrap();
     let amount = match inner {
-        Value::Number(n) => n
-            .as_f64()
-            .ok_or_else(|| format!("{} expects a number", name))? as f32,
+        Value::Number(n) => {
+            n.as_f64()
+                .ok_or_else(|| format!("{} expects a number", name))? as f32
+        }
         _ => return Err(format!("{} expects a number", name)),
     };
     match name.as_str() {
